@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>KeerieKrita</title>
+  <style>
+    @font-face {
+      font-family: 'HK';
+      src: url('fonts/HK.ttf') format('truetype');
+    }
+
+    body {
+      font-family: 'HK', serif;
+      text-align: center;
+      font-size: 2rem;
+      background-color: black;
+      color: white;
+      margin: 0;
+      padding-top: 40px;
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    p {
+      z-index: 1;
+      position: relative;
+    }
+
+    #azffo {
+      position: absolute;
+      bottom: 34%;
+      right: 0;
+      width: 30%;
+      animation: balancar 1s infinite alternate;
+      transform-origin: center bottom;
+    }
+
+    #azffoB {
+      position: absolute;
+      bottom: 33%;
+      right: 30%;
+      width: 35%;
+    }
+
+    @keyframes balancar {
+      0% { transform: rotate(-5deg); }
+      50% { transform: rotate(5deg); }
+      100% { transform: rotate(-5deg); }
+    }
+  </style>
+</head>
+<body>
+  <p>Olá!!! Tem umas coisas legais aqui :)</p>
+
+  <img id="azffo" src="imagens/Azffo.gif" alt="Azffo">
+  <img id="azffoB" src="imagens/AzffoB.png" alt="AzffoB">
+</body>
+</html>
